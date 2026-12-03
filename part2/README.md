@@ -471,6 +471,31 @@ initial overtaking phase.
 
 Download `metadata.yaml` and the `.db3` file into the same local folder.
 
+<!-- four-cars-obstacles-bag -->
+### Four Cars With Obstacles
+
+[Download the four-car recording with obstacles](https://drive.google.com/drive/folders/1T6eO1kTq4EE7l2st7p9RCLaIUPgG2Bi9)
+
+Four vehicles completed ten laps on the Sakhir map with static
+obstacles. The blue vehicle overtook the other three during the
+initial overtaking phase.
+
+| Property | Value |
+| --- | --- |
+| Recording | `obstacles_20261203_171957` |
+| Date | December 3, 2026 |
+| Recording duration | Approximately 20 minutes 56 seconds |
+| Bag size | Approximately 492.4 MiB |
+| Storage format | SQLite3 |
+| Total messages | 384,114 |
+| Configured speed limit after overtaking | 6.0 m/s |
+| Final result | All four vehicles completed 10 laps |
+
+The controller reduces speed when required by curves, obstacles,
+and vehicle separation. The configured limit is not the average speed.
+
+Download `metadata.yaml` and the `.db3` file into the same local folder.
+
 ## 14. CSV Data Exports
 
 The recording folder on Google Drive includes a `csv` subfolder
@@ -562,6 +587,28 @@ from each vehicle.
 Expected data-row counts exclude the header and correspond to the
 messages in the recorded bag.
 
+<!-- four-cars-obstacles-csv -->
+### Four Cars With Obstacles
+
+[Download the CSV files from the recording folder](https://drive.google.com/drive/folders/1T6eO1kTq4EE7l2st7p9RCLaIUPgG2Bi9)
+
+Open the `csv` subfolder for odometry and driving-command data
+from all four vehicles.
+
+| CSV file | Vehicle | Source topic | Expected data rows |
+| --- | --- | --- | --- |
+| `ego_racecar_odom.csv` | Blue | `/ego_racecar/odom` | 22,483 |
+| `drive.csv` | Blue | `/drive` | 22,483 |
+| `opp_racecar_odom.csv` | Orange | `/opp_racecar/odom` | 22,483 |
+| `opp_drive.csv` | Orange | `/opp_drive` | 22,467 |
+| `opp2_racecar_odom.csv` | Green | `/opp2_racecar/odom` | 22,482 |
+| `opp2_drive.csv` | Green | `/opp2_drive` | 22,483 |
+| `opp3_racecar_odom.csv` | Purple | `/opp3_racecar/odom` | 22,482 |
+| `opp3_drive.csv` | Purple | `/opp3_drive` | 22,468 |
+
+Expected row counts exclude the header and correspond to the
+messages reported by the recorded bag.
+
 ## 15. Recorded Data
 
 ### Video 1 — Part 1: Single-Vehicle Racing
@@ -587,3 +634,14 @@ four vehicles complete ten laps.
 [![Four cars without obstacles — ten-lap run](https://img.youtube.com/vi/Jv9mMDenX0A/hqdefault.jpg)](https://www.youtube.com/watch?v=Jv9mMDenX0A)
 
 [Watch the complete run on YouTube](https://www.youtube.com/watch?v=Jv9mMDenX0A)
+
+<!-- four-cars-obstacles-video -->
+### Four Cars With Obstacles — Ten-Lap Run
+
+The blue vehicle overtakes the other three during the initial
+phase. All four vehicles then complete ten laps on the Sakhir
+map with static obstacles.
+
+[![Four cars with obstacles — ten-lap run](https://img.youtube.com/vi/A6mxEiwMpVw/hqdefault.jpg)](https://www.youtube.com/watch?v=A6mxEiwMpVw)
+
+[Watch the complete run on YouTube](https://www.youtube.com/watch?v=A6mxEiwMpVw)
