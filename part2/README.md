@@ -2,12 +2,12 @@
 
 ## 1. Static Obstacle Avoidance and Autonomous Overtaking
 
-**Author:** Byron Ortega  
-**Project:** PROYECTO-VNT  
-**Platform:** Ubuntu 22.04, ROS 2 Humble  
-**Simulator:** F1TENTH Gym ROS  
-**Circuit:** Sakhir  
-**Navigation:** Reactive Follow the Gap  
+**Author:** Byron Ortega
+**Project:** PROYECTO-VNT
+**Platform:** Ubuntu 22.04, ROS 2 Humble
+**Simulator:** F1TENTH Gym ROS
+**Circuit:** Sakhir
+**Navigation:** Reactive Follow the Gap
 
 ---
 
@@ -273,7 +273,7 @@ The following terminal screenshot records the successful overtaking confirmation
 ![Successful overtaking confirmation](../media/part2/Adelantamiento%20exitoso.png)
 
 The video documents the complete run; the terminal screenshot supports
-the overtaking result. 
+the overtaking result.
 <!-- final-part2-evidence:end -->
 
 ## 11. Project Folder Structure
@@ -449,6 +449,28 @@ The bagfiles are hosted externally because of their size.
 ---
 
 <!-- part2-motion-csv -->
+
+<!-- four-cars-clean-bag -->
+### Four Cars Without Obstacles
+
+[Download the four-car recording](https://drive.google.com/drive/folders/14Fel8PT0x4umvmJCmupvUlguOwHOoIp3)
+
+Four vehicles completed ten laps on the Sakhir map without static
+obstacles. The blue vehicle overtook the other three during the
+initial overtaking phase.
+
+| Property | Value |
+| --- | --- |
+| Recording | `clean_20261203_151733` |
+| Date | December 3, 2026 |
+| Recording duration | Approximately 35 minutes 28 seconds |
+| Bag size | Approximately 834.5 MiB |
+| Storage format | SQLite3 |
+| Total messages | 653,825 |
+| Final result | `COMPLETE` — all four vehicles completed 10 laps |
+
+Download `metadata.yaml` and the `.db3` file into the same local folder.
+
 ## 14. CSV Data Exports
 
 The recording folder on Google Drive includes a `csv` subfolder
@@ -517,6 +539,29 @@ or workspaces are stored elsewhere.
 
 ---
 <!-- recorded-videos:start -->
+
+<!-- four-cars-clean-csv -->
+### Four Cars Without Obstacles
+
+[Download the CSV files from the recording folder](https://drive.google.com/drive/folders/14Fel8PT0x4umvmJCmupvUlguOwHOoIp3)
+
+Open the `csv` subfolder for odometry and driving-command data
+from each vehicle.
+
+| CSV file | Vehicle | Source topic | Data rows |
+| --- | --- | --- | --- |
+| `ego_racecar_odom.csv` | Blue | `/ego_racecar/odom` | 38,113 |
+| `drive.csv` | Blue | `/drive` | 38,113 |
+| `opp_racecar_odom.csv` | Orange | `/opp_racecar/odom` | 38,113 |
+| `opp_drive.csv` | Orange | `/opp_drive` | 38,104 |
+| `opp2_racecar_odom.csv` | Green | `/opp2_racecar/odom` | 38,113 |
+| `opp2_drive.csv` | Green | `/opp2_drive` | 38,104 |
+| `opp3_racecar_odom.csv` | Purple | `/opp3_racecar/odom` | 38,113 |
+| `opp3_drive.csv` | Purple | `/opp3_drive` | 38,104 |
+
+Expected data-row counts exclude the header and correspond to the
+messages in the recorded bag.
+
 ## 15. Recorded Data
 
 ### Video 1 — Part 1: Single-Vehicle Racing
@@ -532,3 +577,13 @@ the initial overtaking maneuver.
 
 [Watch Video 2 on YouTube](https://www.youtube.com/watch?v=gPK7UnPUaxw)
 <!-- recorded-videos:end -->
+
+<!-- four-cars-clean-video -->
+### Four Cars Without Obstacles — Ten-Lap Run
+
+The blue vehicle overtakes the other three at the start, and all
+four vehicles complete ten laps.
+
+[![Four cars without obstacles — ten-lap run](https://img.youtube.com/vi/Jv9mMDenX0A/hqdefault.jpg)](https://www.youtube.com/watch?v=Jv9mMDenX0A)
+
+[Watch the complete run on YouTube](https://www.youtube.com/watch?v=Jv9mMDenX0A)
