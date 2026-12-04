@@ -636,8 +636,7 @@ four vehicles complete ten laps.
 [Watch the complete run on YouTube](https://www.youtube.com/watch?v=Jv9mMDenX0A)
 
 <!-- video-data-Jv9mMDenX0A -->
-- [Download ROS 2 bagfile — database and metadata](https://drive.google.com/drive/folders/14Fel8PT0x4umvmJCmupvUlguOwHOoIp3)
-- [Download CSV data — open the csv subfolder](https://drive.google.com/drive/folders/14Fel8PT0x4umvmJCmupvUlguOwHOoIp3)
+[Download CSV data](https://drive.google.com/drive/folders/14Fel8PT0x4umvmJCmupvUlguOwHOoIp3)
 
 <!-- four-cars-obstacles-video -->
 ### Four Cars With Obstacles — Ten-Lap Run
@@ -651,5 +650,4 @@ map with static obstacles.
 [Watch the complete run on YouTube](https://www.youtube.com/watch?v=A6mxEiwMpVw)
 
 <!-- video-data-A6mxEiwMpVw -->
-- [Download ROS 2 bagfile — database and metadata](https://drive.google.com/drive/folders/1T6eO1kTq4EE7l2st7p9RCLaIUPgG2Bi9)
-- [Download CSV data — open the csv subfolder](https://drive.google.com/drive/folders/1T6eO1kTq4EE7l2st7p9RCLaIUPgG2Bi9)
+[Download CSV data](https://drive.google.com/drive/folders/1T6eO1kTq4EE7l2st7p9RCLaIUPgG2Bi9)
