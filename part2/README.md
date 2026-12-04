@@ -86,23 +86,9 @@ The simulation installation tutorial is available at:
 
 ## 5. Development Strategy
 
-The project will be developed and validated
-through independent stages.
-
-| Stage | Objective | Status |
-|---|---|---|
-| 1 | Repository and documentation setup | In progress |
-| 2 | Five static obstacles on Sakhir | Planned |
-| 3 | LiDAR detection and avoidance | Planned |
-| 4 | Ten collision-free laps | Planned |
-| 5 | Second autonomous vehicle | Planned |
-| 6 | Independent vehicle controllers | Planned |
-| 7 | Dual-vehicle RViz visualization | Planned |
-| 8 | Autonomous overtaking | Planned |
-| 9 | Final ten-lap competition | Planned |
-
-Only completed and verified experiments will
-be marked as successful.
+The project progressed from static obstacle avoidance to two-vehicle initial
+overtaking, then to four-vehicle experiments on both maps. Completed runs,
+videos and datasets are documented below.
 
 ---
 
@@ -136,8 +122,7 @@ A separate working copy was created:
 The original map and simulator configuration
 remain unchanged.
 
-Obstacle placement and simulation validation
-are pending.
+The completed obstacle trial is documented in Section 9.
 
 
 
@@ -178,8 +163,7 @@ with the first obstacle loaded into RViz.
 The original Sakhir map and the Part 1 controller
 were preserved.
 
-visualization completed. LiDAR detection and
-collision-free avoidance remain to be validated.
+This preliminary visualization preceded the completed trial in Section 9.
 
 ## 7. Two-Vehicle Racing System
 
@@ -192,7 +176,7 @@ Screenshots will be stored in:
 
 `../media/part2/`
 
-### Planned Evidence
+### Evidence File Reference
 
 | File | Description |
 |---|---|
@@ -206,8 +190,8 @@ Screenshots will be stored in:
 | `08-overtaking.png` | Autonomous overtaking |
 | `09-two-cars-results.png` | Final racing results |
 
-Images and video links will be included
-after their corresponding tests are completed.
+Available screenshots and videos are embedded in the results sections.
+Some names in this reference table describe development-stage captures.
 
 ---
 
@@ -297,6 +281,49 @@ The paths below assume these workspace locations:
 - Project: `~/PROYECTO-VNT`
 
 Adapt the paths if your workspaces are stored elsewhere.
+
+<!-- simulator-config-setup -->
+### Prepare the Two-Vehicle Simulator Configuration
+
+First install the simulator and build this project as described in the
+[main README](../README.md#7-installation). The commands below assume the
+simulator source workspace is `~/F1Tenth-Repository`.
+
+Stop the simulator before changing its configuration. Save its current
+`src/f1tenth_gym_ros/config/sim.yaml` outside this repository if you need to
+restore a previous setup. Then run:
+
+```bash
+cd ~/PROYECTO-VNT
+python3 - <<'CONFIG'
+from pathlib import Path
+import shutil
+import yaml
+
+project = Path.home() / 'PROYECTO-VNT'
+simulator = Path.home() / 'F1Tenth-Repository/src/f1tenth_gym_ros'
+if not simulator.is_dir():
+    raise SystemExit('Install the simulator workspace first.')
+destination = simulator / 'maps/part2'
+destination.mkdir(parents=True, exist_ok=True)
+for ext in ('.png', '.yaml'):
+    shutil.copy2(project / ('maps/part2/final-run/Sakhir_obstacles' + ext),
+                 destination / ('Sakhir_obstacles' + ext))
+config = yaml.safe_load((project / 'config/part2/sim.yaml').read_text())
+config['bridge']['ros__parameters']['map_path'] = str(destination / 'Sakhir_obstacles')
+(simulator / 'config/sim.yaml').write_text(yaml.safe_dump(config, sort_keys=False))
+print('Final obstacle map and two-car configuration installed for this user.')
+CONFIG
+
+source /opt/ros/humble/setup.bash
+cd ~/F1Tenth-Repository
+colcon build --packages-select f1tenth_gym_ros --symlink-install
+```
+
+This replaces the simulator's active configuration with the published final
+two-car starting poses and adapts the map path to the current user. For a
+one-car run, restore the original map and set `num_agent: 1`. The four-car
+runner is separate and does not use this `sim.yaml`.
 
 ### Startup Order
 
@@ -408,6 +435,14 @@ and restart both timers and both controllers in the order shown above.
 ---
 
 <!-- part2-rosbag-download -->
+<!-- four-car-run-guide -->
+### Running the Four-Vehicle Experiments
+
+The [four-vehicle guide](../scripts/four_cars/README.md) includes dependencies,
+the simulator, four counters, group camera, recording, start service and CSV
+export commands. Use `--map clean --speed 3.0` for the published clean-map
+configuration and `--map obstacles --speed 6.0` for the obstacle run.
+
 ## 13. ROS 2 Bagfiles
 
 [Download the Part 2 recording from Google Drive](https://drive.google.com/drive/folders/1mSNaIIK1uclzvixslcnynUkVGrrng0dr)

@@ -422,3 +422,20 @@ a separate README.
 ### [View Part 2 — Complete Documentation](part2/README.md)
 
 **Developed by Byron Ortega — PROYECTO-VNT**
+
+
+<!-- reproduction-guide -->
+## Reproducing the Experiments
+
+- **Part 1, one vehicle:** installation and three-terminal startup are above.
+  Set the simulator to `num_agent: 1` and the original `Sakhir_map` before
+  launching it. The example controller parameters are not an archived exact
+  configuration of the original video; its exact reproduction remains a
+  documentation limitation.
+- **Part 2, two vehicles:** use the [configuration and startup guide](part2/README.md#12-running-the-two-vehicle-demonstration).
+- **Four vehicles, both maps:** follow the [complete installation, terminal,
+  camera, recording and CSV guide](scripts/four_cars/README.md).
+
+The simulator is installed separately. This repository contains project
+source and map assets; `build`, `install`, logs and VM images are not required
+downloads. Recorded bags and CSVs are linked from the evidence sections.

@@ -1,0 +1,146 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+  - Class: rviz_common/Tool Properties
+    Name: Tool Properties
+Visualization Manager:
+  Class: ''
+  Name: root
+  Enabled: true
+  Global Options:
+    Background Color: 48; 48; 48
+    Fixed Frame: map
+    Frame Rate: 30
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/FocusCamera
+    - Class: rviz_default_plugins/Measure
+  Displays:
+    - Class: rviz_default_plugins/Map
+      Name: Sakhir
+      Enabled: true
+      Topic:
+        Value: /map
+        Depth: 1
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+      Alpha: 1
+      Draw Behind: true
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Finish line counters and lap paths
+      Enabled: true
+      Topic:
+        Value: /four_car/markers
+        Depth: 5
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+    - Class: rviz_default_plugins/RobotModel
+      Name: BLUE F1TENTH
+      Enabled: true
+      Visual Enabled: true
+      Collision Enabled: false
+      Alpha: 1
+      Description Source: Topic
+      Description Topic:
+        Value: /four_car/robot_description_0
+        Depth: 1
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+      TF Prefix: ''
+      Update Interval: 0
+    - Class: rviz_default_plugins/RobotModel
+      Name: ORANGE F1TENTH
+      Enabled: true
+      Visual Enabled: true
+      Collision Enabled: false
+      Alpha: 1
+      Description Source: Topic
+      Description Topic:
+        Value: /four_car/robot_description_1
+        Depth: 1
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+      TF Prefix: ''
+      Update Interval: 0
+    - Class: rviz_default_plugins/RobotModel
+      Name: GREEN F1TENTH
+      Enabled: true
+      Visual Enabled: true
+      Collision Enabled: false
+      Alpha: 1
+      Description Source: Topic
+      Description Topic:
+        Value: /four_car/robot_description_2
+        Depth: 1
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+      TF Prefix: ''
+      Update Interval: 0
+    - Class: rviz_default_plugins/RobotModel
+      Name: PURPLE F1TENTH
+      Enabled: true
+      Visual Enabled: true
+      Collision Enabled: false
+      Alpha: 1
+      Description Source: Topic
+      Description Topic:
+        Value: /four_car/robot_description_3
+        Depth: 1
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+      TF Prefix: ''
+      Update Interval: 0
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Name: Current View
+      Distance: 150
+      Pitch: 1.2
+      Yaw: 1.5708
+      Focal Point: {X: 20, Y: 10, Z: 0}
+      Target Frame: map
+    Saved:
+      - Class: rviz_default_plugins/Orbit
+        Name: Follow BLUE
+        Distance: 6
+        Pitch: 0.75
+        Yaw: -1.5708
+        Focal Point: {X: 0, Y: 0, Z: 0}
+        Target Frame: ego_racecar/base_link
+      - Class: rviz_default_plugins/Orbit
+        Name: Follow ORANGE
+        Distance: 6
+        Pitch: 0.75
+        Yaw: -1.5708
+        Focal Point: {X: 0, Y: 0, Z: 0}
+        Target Frame: opp_racecar/base_link
+      - Class: rviz_default_plugins/Orbit
+        Name: Follow GREEN
+        Distance: 6
+        Pitch: 0.75
+        Yaw: -1.5708
+        Focal Point: {X: 0, Y: 0, Z: 0}
+        Target Frame: opp2_racecar/base_link
+      - Class: rviz_default_plugins/Orbit
+        Name: Follow PURPLE
+        Distance: 6
+        Pitch: 0.75
+        Yaw: -1.5708
+        Focal Point: {X: 0, Y: 0, Z: 0}
+        Target Frame: opp3_racecar/base_link
+      - Class: rviz_default_plugins/Orbit
+        Name: Whole track
+        Distance: 150
+        Pitch: 1.2
+        Yaw: 1.5708
+        Focal Point: {X: 20, Y: 10, Z: 0}
+        Target Frame: map
+Window Geometry:
+  Width: 1400
+  Height: 900
+  Hide Left Dock: false
+  Hide Right Dock: false
