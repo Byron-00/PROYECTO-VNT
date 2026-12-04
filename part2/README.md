@@ -573,16 +573,6 @@ or workspaces are stored elsewhere.
 Open the `csv` subfolder for odometry and driving-command data
 from each vehicle.
 
-| CSV file | Vehicle | Source topic | Data rows |
-| --- | --- | --- | --- |
-| `ego_racecar_odom.csv` | Blue | `/ego_racecar/odom` | 38,113 |
-| `drive.csv` | Blue | `/drive` | 38,113 |
-| `opp_racecar_odom.csv` | Orange | `/opp_racecar/odom` | 38,113 |
-| `opp_drive.csv` | Orange | `/opp_drive` | 38,104 |
-| `opp2_racecar_odom.csv` | Green | `/opp2_racecar/odom` | 38,113 |
-| `opp2_drive.csv` | Green | `/opp2_drive` | 38,104 |
-| `opp3_racecar_odom.csv` | Purple | `/opp3_racecar/odom` | 38,113 |
-| `opp3_drive.csv` | Purple | `/opp3_drive` | 38,104 |
 
 Expected data-row counts exclude the header and correspond to the
 messages in the recorded bag.
@@ -595,16 +585,6 @@ messages in the recorded bag.
 Open the `csv` subfolder for odometry and driving-command data
 from all four vehicles.
 
-| CSV file | Vehicle | Source topic | Expected data rows |
-| --- | --- | --- | --- |
-| `ego_racecar_odom.csv` | Blue | `/ego_racecar/odom` | 22,483 |
-| `drive.csv` | Blue | `/drive` | 22,483 |
-| `opp_racecar_odom.csv` | Orange | `/opp_racecar/odom` | 22,483 |
-| `opp_drive.csv` | Orange | `/opp_drive` | 22,467 |
-| `opp2_racecar_odom.csv` | Green | `/opp2_racecar/odom` | 22,482 |
-| `opp2_drive.csv` | Green | `/opp2_drive` | 22,483 |
-| `opp3_racecar_odom.csv` | Purple | `/opp3_racecar/odom` | 22,482 |
-| `opp3_drive.csv` | Purple | `/opp3_drive` | 22,468 |
 
 Expected row counts exclude the header and correspond to the
 messages reported by the recorded bag.
@@ -638,6 +618,20 @@ four vehicles complete ten laps.
 <!-- video-data-Jv9mMDenX0A -->
 [Download CSV data](https://drive.google.com/drive/folders/14Fel8PT0x4umvmJCmupvUlguOwHOoIp3)
 
+<!-- table-below-four-cars-clean-video -->
+| CSV file | Vehicle | Source topic | Data rows |
+| --- | --- | --- | --- |
+| `ego_racecar_odom.csv` | Blue | `/ego_racecar/odom` | 38,113 |
+| `drive.csv` | Blue | `/drive` | 38,113 |
+| `opp_racecar_odom.csv` | Orange | `/opp_racecar/odom` | 38,113 |
+| `opp_drive.csv` | Orange | `/opp_drive` | 38,104 |
+| `opp2_racecar_odom.csv` | Green | `/opp2_racecar/odom` | 38,113 |
+| `opp2_drive.csv` | Green | `/opp2_drive` | 38,104 |
+| `opp3_racecar_odom.csv` | Purple | `/opp3_racecar/odom` | 38,113 |
+| `opp3_drive.csv` | Purple | `/opp3_drive` | 38,104 |
+
+Data-row counts exclude the header.
+
 <!-- four-cars-obstacles-video -->
 ### Four Cars With Obstacles — Ten-Lap Run
 
@@ -651,3 +645,17 @@ map with static obstacles.
 
 <!-- video-data-A6mxEiwMpVw -->
 [Download CSV data](https://drive.google.com/drive/folders/1T6eO1kTq4EE7l2st7p9RCLaIUPgG2Bi9)
+
+<!-- table-below-four-cars-obstacles-video -->
+| CSV file | Vehicle | Source topic | Expected data rows |
+| --- | --- | --- | --- |
+| `ego_racecar_odom.csv` | Blue | `/ego_racecar/odom` | 22,483 |
+| `drive.csv` | Blue | `/drive` | 22,483 |
+| `opp_racecar_odom.csv` | Orange | `/opp_racecar/odom` | 22,483 |
+| `opp_drive.csv` | Orange | `/opp_drive` | 22,467 |
+| `opp2_racecar_odom.csv` | Green | `/opp2_racecar/odom` | 22,482 |
+| `opp2_drive.csv` | Green | `/opp2_drive` | 22,483 |
+| `opp3_racecar_odom.csv` | Purple | `/opp3_racecar/odom` | 22,482 |
+| `opp3_drive.csv` | Purple | `/opp3_drive` | 22,468 |
+
+Data-row counts exclude the header.
